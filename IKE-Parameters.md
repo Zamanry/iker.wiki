@@ -86,7 +86,7 @@ In RFCs and open source implementations, various algorithms and methods are give
 | 65008 | XAUTHRespRSA encryption |
 | 65009 | XAUTH_RSA revised encryption |
 | 65010 | XAUTHRespRSA revised encryption |
-## IKEv1/2 Group Codes
+## IKEv1/2 Key Exchange Codes
 | Code | Method |
 | - | - |
 | 1 | 1:modp768 |
