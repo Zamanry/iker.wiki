@@ -86,3 +86,36 @@ In RFCs and open source implementations, various algorithms and methods are give
 | 65008 | XAUTHRespRSA encryption |
 | 65009 | XAUTH_RSA revised encryption |
 | 65010 | XAUTHRespRSA revised encryption |
+## IKEv1/2 Group Codes
+| Code | Method |
+| - | - |
+| 1 | 1:modp768
+| 2 | 2:modp1024
+| 3 | 3:ec2n155
+| 4 | 4:ec2n185
+| 5 | 5:modp1536
+| 6 | 6:ec2n163
+| 7 | 7:ec2n163
+| 8 | 8:ec2n283
+| 9 | 9:ec2n283
+| 10 | 10:ec2n409
+| 11 | 11:ec2n409
+| 12 | 12:ec2n571
+| 13 | 13:ec2n571
+| 14 | 14:modp2048
+| 15 | 15:modp3072
+| 16 | 16:modp4096
+| 17 | 17:modp6144
+| 18 | 18:modp8192
+| 19 | 19:ecp256
+| 20 | 20:ecp384
+| 21 | 21:ecp521
+| 22 | 22:modp1024s160
+| 23 | 23:modp2048s224
+| 24 | 24:modp2048s256
+| 25 | 25:ecp192
+| 26 | 26:ecp224
+| 27 | 27:brainpoolP224r1
+| 28 | 28:brainpoolP256r1
+| 29 | 29:brainpoolP384r1
+| 30 | 30:brainpoolP512r1
