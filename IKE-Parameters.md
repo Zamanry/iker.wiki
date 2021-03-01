@@ -37,6 +37,10 @@ In RFCs and open source implementations, various algorithms and methods are give
 | 19 | AES_GCM_ICV12 |
 | 20 | AES_GCM_ICV16 |
 | 23 | Camellia_CBC |
+| 24 | Camellia_CTR |
+| 25 | Camellia_CCM-8iICV |
+| 26 | Camellia_CCM_12ICV |
+| 27 | Camellia _CCM_16ICV |
 ## IKEv1 Hash Algorithm Codes
 | Code | Algorithm |
 | - | - |
