@@ -13,7 +13,6 @@ In RFCs and open source implementations, various algorithms and methods are give
 | 8 | Camellia |
 | 65001 | Mars |
 | 65002 | RC6 |
-| 65003 | ID_65003 - unused |
 | 65004 | Serpent |
 | 65005 | Twofish |
 ## IKEv2 Encryption Algorithm Codes
